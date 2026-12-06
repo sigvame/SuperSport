@@ -221,7 +221,7 @@ body {
 .hero-rune-strip {
   font-size: 15px;
   letter-spacing: 6px;
-  color: var(--steel-light);
+  color: var(--accent-red);
   margin-bottom: 24px;
   user-select: none;
 }
